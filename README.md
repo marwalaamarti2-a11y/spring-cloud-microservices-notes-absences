@@ -1,4 +1,4 @@
-# TP3 – Architectures logicielles avancées : parties A et C (configuration centralisée)
+# Architectures logicielles avancées : parties A et C (configuration centralisée)
 
 Point d'entrée unique (Spring Cloud Gateway), découverte de services (Eureka) et configuration centralisée (Spring Cloud Config).
 
