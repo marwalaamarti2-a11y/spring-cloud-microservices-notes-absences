@@ -4,7 +4,7 @@
          xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
     <modelVersion>4.0.0</modelVersion>
 
-    <!-- Projet agrégateur : permet d'ouvrir les 4 services d'un coup dans IntelliJ -->
+    <!-- Projet agrégateur : permet d'ouvrir les 5 services d'un coup dans IntelliJ -->
     <groupId>com.ensaf</groupId>
     <artifactId>tp3-microservices</artifactId>
     <version>0.0.1-SNAPSHOT</version>
@@ -12,6 +12,7 @@
     <name>tp3-microservices</name>
 
     <modules>
+        <module>config-service</module>
         <module>discovery-service</module>
         <module>absence-service</module>
         <module>note-service</module>
