@@ -1,0 +1,25 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: gateway-service
+  cloud:
+    gateway:
+      server:
+        webflux:
+          routes:
+            # lb://nom-du-service : la gateway demande à Eureka où se trouve le service
+            - id: absence-service
+              uri: lb://absence-service
+              predicates:
+                - Path=/api/absences/**
+            - id: note-service
+              uri: lb://note-service
+              predicates:
+                - Path=/api/etudiants/**
+
+eureka:
+  client:
+    service-url:
+      defaultZone: http://localhost:8761/eureka/
